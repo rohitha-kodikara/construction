@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a finished building ready for handover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#20304e"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M56 0H0V56" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="800" fill="url(#bg)"/>
+  <rect width="1600" height="800" fill="url(#grid)"/>
+  <circle cx="300" cy="220" r="300" fill="url(#glow)"/>
+
+  <g transform="translate(180 120)">
+    <rect x="0" y="180" width="340" height="420" fill="#2b3a5c" rx="2"/>
+    <g fill="#fbbf24">
+      <rect x="30" y="220" width="70" height="80"/><rect x="130" y="220" width="70" height="80"/><rect x="230" y="220" width="70" height="80"/>
+      <rect x="30" y="330" width="70" height="80"/><rect x="130" y="330" width="70" height="80"/><rect x="230" y="330" width="70" height="80"/>
+    </g>
+    <rect x="0" y="560" width="340" height="40" fill="#f59e0b" opacity="0.9"/>
+  </g>
+
+  <g transform="translate(900 90)">
+    <rect x="0" y="150" width="520" height="450" fill="#33456a" rx="2"/>
+    <g fill="#fcd34d">
+      <rect x="30" y="190" width="90" height="95"/><rect x="150" y="190" width="90" height="95"/><rect x="270" y="190" width="90" height="95"/><rect x="390" y="190" width="90" height="95"/>
+      <rect x="30" y="315" width="90" height="95"/><rect x="150" y="315" width="90" height="95"/><rect x="270" y="315" width="90" height="95"/><rect x="390" y="315" width="90" height="95"/>
+    </g>
+    <rect x="0" y="555" width="520" height="45" fill="#f59e0b"/>
+  </g>
+
+  <rect x="130" y="660" width="1340" height="10" fill="#f59e0b" opacity="0.6"/>
+
+  <g fill="#ffffff">
+    <path d="M700 160 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.9"/>
+    <path d="M560 300 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.9"/>
+    <path d="M1420 200 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.9"/>
+  </g>
+  <g fill="#fbbf24">
+    <path d="M680 360 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z"/>
+    <path d="M1380 380 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+import React from 'react';
+import Container from '../ui/Container';
+import SectionHeading from '../ui/SectionHeading';
+import { motion } from 'framer-motion';
+import ImageHover from '../ui/ImageHover';
+
+const About = () => {
+  return (
+    <section id="about" className="py-24 md:py-32 bg-white overflow-hidden">
+      <Container>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="relative"
+          >
+            <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl aspect-[4/5]">
+              <ImageHover>
+                <img 
+                  src="https://images.unsplash.com/photo-1581578731548-c64695cc6958?auto=format&fit=crop&q=80&w=800" 
+                  alt="About our company" 
+                  className="w-full h-full object-cover"
+                />
+              </ImageHover>
+            </div>
+            {/* Decorative elements */}
+            <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-brand-500/10 rounded-full blur-3xl -z-10" />
+            <div className="absolute -top-6 -left-6 w-48 h-48 bg-brand-500/10 rounded-full blur-3xl -z-10" />
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+          >
+            <span className="text-brand-600 font-bold uppercase tracking-widest text-sm">Our Story</span>
+            <h2 className="text-3xl md:text-4xl font-bold text-ink-900 mt-4 mb-6 leading-tight">
+              Specializing in the Final Step of Your Construction Journey.
+            </h2>
+            <p className="text-ink-600 text-lg leading-relaxed mb-6">
+              At ConstructClean, we bridge the gap between a finished building and a lived-in space. We understand that the final cleaning is more than just a service—it's the critical moment that defines the quality of the entire project.
+            </p>
+            <p className="text-ink-600 text-lg leading-relaxed mb-8">
+              Serving contractors, developers, and property managers, our team brings specialized knowledge and professional equipment to handle the unique challenges of post-construction environments.
+            </p>
+            <button className="text-ink-900 font-bold flex items-center gap-2 group">
+              Learn More About Us 
+              <span className="group-hover:translate-x-1 transition-transform">→</span>
+            </button>
+          </motion.div>
+        </div>
+      </Container>
+    </section>
+  );
+};
+
+export default About;

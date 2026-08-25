@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Commercial construction cleaning - office building">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#0f172a" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bldg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#8fa0b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <rect x="140" y="120" width="240" height="480" fill="url(#bldg)" rx="3"/>
+  <g fill="#ffffff">
+    <rect x="172" y="170" width="46" height="56"/><rect x="250" y="170" width="46" height="56"/><rect x="328" y="170" width="46" height="56"/>
+    <rect x="172" y="260" width="46" height="56"/><rect x="250" y="260" width="46" height="56"/><rect x="328" y="260" width="46" height="56"/>
+    <rect x="172" y="350" width="46" height="56"/><rect x="250" y="350" width="46" height="56"/><rect x="328" y="350" width="46" height="56"/>
+    <rect x="172" y="440" width="46" height="56"/><rect x="250" y="440" width="46" height="56"/><rect x="328" y="440" width="46" height="56"/>
+  </g>
+
+  <rect x="420" y="220" width="240" height="380" fill="#aab6c8" rx="3"/>
+  <g fill="#ffffff">
+    <rect x="450" y="270" width="46" height="56"/><rect x="528" y="270" width="46" height="56"/><rect x="606" y="270" width="46" height="56"/>
+    <rect x="450" y="360" width="46" height="56"/><rect x="528" y="360" width="46" height="56"/><rect x="606" y="360" width="46" height="56"/>
+    <rect x="450" y="450" width="46" height="56"/><rect x="528" y="450" width="46" height="56"/><rect x="606" y="450" width="46" height="56"/>
+  </g>
+
+  <g fill="#f59e0b">
+    <path d="M90 200 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" opacity="0.9"/>
+    <path d="M700 300 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" opacity="0.85"/>
+  </g>
+  <g fill="#ffffff">
+    <path d="M300 90 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.95"/>
+    <path d="M560 170 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.95"/>
+  </g>
+  <rect x="420" y="600" width="240" height="14" fill="#f59e0b" opacity="0.8"/>
+  <rect x="140" y="600" width="240" height="14" fill="#f59e0b" opacity="0.8"/>
+</svg>

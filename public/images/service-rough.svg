@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Rough construction cleanup - debris removal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#0f172a" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="bldg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+
+  <rect x="40" y="300" width="320" height="300" fill="url(#bldg)" rx="2"/>
+  <g fill="#ffffff">
+    <rect x="76" y="350" width="52" height="68"/><rect x="152" y="350" width="52" height="68"/><rect x="228" y="350" width="52" height="68"/>
+    <rect x="76" y="452" width="52" height="68"/><rect x="152" y="452" width="52" height="68"/><rect x="228" y="452" width="52" height="68"/>
+  </g>
+
+  <g transform="translate(470 300)">
+    <path d="M0 150 h170 v24 a36 36 0 0 1 -36 36 h-98 a36 36 0 0 1 -36 -36z" fill="#f59e0b"/>
+    <line x1="136" y1="150" x2="170" y2="96" stroke="#334155" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(600 220)">
+    <line x1="0" y1="0" x2="0" y2="120" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-40" y="120" width="80" height="24" rx="10" fill="#f59e0b"/>
+    <path d="M-36 144 v-10 h9 v10 h-9z M-14 144 v-10 h9 v10 h-9z M8 144 v-10 h9 v10 h-9z M30 144 v-10 h-9 v10 h9z" fill="#64748b"/>
+  </g>
+  <g fill="#64748b">
+    <rect x="520" y="420" width="56" height="38" rx="5" transform="rotate(10 548 439)"/>
+    <circle cx="640" cy="440" r="16"/>
+  </g>
+  <g fill="#f59e0b">
+    <path d="M420 140 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" opacity="0.85"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Final detail cleaning - windows, glass and fixtures">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fafc"/>
+      <stop offset="1" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#0f172a" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <circle cx="600" cy="220" r="230" fill="url(#glow)"/>
+
+  <rect x="120" y="120" width="240" height="260" fill="#eaf1fb" rx="4" stroke="#3b6fb5" stroke-width="7"/>
+  <g stroke="#b6c8e4" stroke-width="4">
+    <path d="M150 180 L210 360 M220 180 L270 360 M320 180 L340 360 M150 250 L360 250 M150 180 L360 180 M150 340 L360 340"/>
+  </g>
+
+  <rect x="440" y="120" width="240" height="260" fill="#eaf1fb" rx="4" stroke="#3b6fb5" stroke-width="7"/>
+  <g stroke="#b6c8e4" stroke-width="4">
+    <path d="M470 180 L530 360 M540 180 L590 360 M640 180 L660 360 M470 250 L680 250 M470 180 L680 180 M470 340 L680 340"/>
+  </g>
+
+  <g transform="translate(520 470)">
+    <circle cx="0" cy="0" r="58" fill="#f59e0b" opacity="0.15"/>
+    <g fill="none" stroke="#f59e0b" stroke-width="7" stroke-linecap="round">
+      <circle cx="0" cy="0" r="38"/>
+      <path d="M0 -56 v-10 M0 56 v10 M-56 0 h-10 M56 0 h10"/>
+    </g>
+  </g>
+  <g fill="#f59e0b">
+    <path d="M180 480 l7 17 17 7 -17 7 -7 17 -7 -17 -17 -7 17 -7z" opacity="0.85"/>
+    <path d="M340 450 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6z" opacity="0.7"/>
+  </g>
+  <g fill="#ffffff">
+    <path d="M300 160 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5z" opacity="0.95"/>
+  </g>
+</svg>
