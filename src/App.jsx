@@ -18,6 +18,7 @@ import QuoteSection from './components/sections/QuoteSection';
 import FAQ from './components/sections/FAQ';
 import FinalCTA from './components/sections/FinalCTA';
 import Contact from './components/sections/Contact';
+import ScrollButtons from './components/ui/ScrollButtons';
 
 function App() {
   useEffect(() => {
@@ -57,6 +58,7 @@ function App() {
         <Contact />
       </main>
       <Footer />
+      <ScrollButtons />
     </div>
   );
 }

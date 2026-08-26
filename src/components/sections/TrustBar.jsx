@@ -14,12 +14,7 @@ const TrustBar = () => {
   ];
 
   return (
-    <div className="relative py-8 border-b border-white/10 overflow-hidden">
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: "url('/images/track.jpg')" }}
-      />
-      <div className="absolute inset-0 bg-black/70" />
+    <div className="relative py-8 border-b border-white/10 overflow-hidden bg-ink-950">
 
       <Container className="relative z-10">
         <div className="relative flex flex-wrap justify-center lg:justify-between items-center gap-y-4 gap-x-8 transition-all duration-500">

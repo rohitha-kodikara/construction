@@ -1,10 +1,22 @@
-import React from 'react';
+import React, { useState, useCallback } from 'react';
 import Container from '../ui/Container';
 import SectionHeading from '../ui/SectionHeading';
 import { motion } from 'framer-motion';
 import { Phone, Mail, MapPin, Clock } from 'lucide-react';
+import Toast from '../ui/Toast';
 
 const Contact = () => {
+  const [showToast, setShowToast] = useState(false);
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    setShowToast(true);
+    e.target.reset();
+  };
+
+  const handleCloseToast = useCallback(() => {
+    setShowToast(false);
+  }, []);
   return (
     <section id="contact" className="relative py-24 md:py-32 overflow-hidden">
       <div 
@@ -30,7 +42,7 @@ const Contact = () => {
           >
             <div>
               <h3 className="text-2xl font-bold text-white mb-6">Contact Information</h3>
-              <div className="space-y-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6">
                 <div className="flex items-start gap-4">
                   <div className="w-12 h-12 rounded-xl bg-brand-500/20 flex items-center justify-center shrink-0">
                     <Phone className="w-6 h-6 text-brand-400" />
@@ -78,13 +90,18 @@ const Contact = () => {
             viewport={{ once: true }}
             className="noise-bg bg-ink-950/60 backdrop-blur-sm p-8 md:p-12 rounded-3xl border border-white/10"
           >
+             <Toast 
+               message="Your message has been sent successfully!" 
+               isVisible={showToast} 
+               onClose={handleCloseToast} 
+             />
              <h3 className="text-2xl font-bold text-white mb-6">Send an Inquiry</h3>
              <p className="text-ink-300 mb-8">Have a question or need immediate assistance? Drop us a message.</p>
-             <form className="space-y-4">
-                <input type="text" placeholder="Your Name" className="w-full px-4 py-3 rounded-xl bg-ink-800/60 border border-white/10 text-white placeholder:text-ink-400 focus:ring-2 focus:ring-brand-500 outline-none transition-all" />
-                <input type="email" placeholder="Your Email" className="w-full px-4 py-3 rounded-xl bg-ink-800/60 border border-white/10 text-white placeholder:text-ink-400 focus:ring-2 focus:ring-brand-500 outline-none transition-all" />
-                <textarea placeholder="Your Message" rows={4} className="w-full px-4 py-3 rounded-xl bg-ink-800/60 border border-white/10 text-white placeholder:text-ink-400 focus:ring-2 focus:ring-brand-500 outline-none transition-all"></textarea>
-                <button className="w-full bg-brand-600 text-white font-bold py-4 rounded-xl hover:bg-brand-700 transition-all">Send Message</button>
+             <form onSubmit={handleSubmit} className="space-y-4">
+                <input type="text" placeholder="Your Name" required className="w-full px-4 py-3 rounded-xl bg-ink-800/60 border border-white/10 text-white placeholder:text-ink-400 focus:ring-2 focus:ring-brand-500 outline-none transition-all" />
+                <input type="email" placeholder="Your Email" required className="w-full px-4 py-3 rounded-xl bg-ink-800/60 border border-white/10 text-white placeholder:text-ink-400 focus:ring-2 focus:ring-brand-500 outline-none transition-all" />
+                <textarea placeholder="Your Message" rows={4} required className="w-full px-4 py-3 rounded-xl bg-ink-800/60 border border-white/10 text-white placeholder:text-ink-400 focus:ring-2 focus:ring-brand-500 outline-none transition-all"></textarea>
+                <button type="submit" className="w-full bg-brand-600 text-white font-bold py-4 rounded-xl hover:bg-brand-700 transition-all cursor-pointer">Send Message</button>
              </form>
           </motion.div>
         </div>

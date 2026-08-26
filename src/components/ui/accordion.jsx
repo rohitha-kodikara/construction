@@ -31,7 +31,7 @@ const AccordionItem = ({ children, value, className = "" }) => {
   return (
     <AccordionItemContext.Provider value={{ value, isOpen }}>
       <div
-        className={`border-b border-ink-100 ${className}`}
+        className={`${className}`}
         data-state={isOpen ? 'open' : 'closed'}
       >
         {children}
@@ -61,7 +61,7 @@ const AccordionTrigger = ({ children, className = "" }) => {
         strokeWidth="2"
         strokeLinecap="round"
         strokeLinejoin="round"
-        className={`h-4 w-4 shrink-0 transition-transform duration-200 ${
+        className={`h-5 w-5 shrink-0 transition-transform duration-200 ${
           isOpen ? 'rotate-180' : ''
         }`}
       >

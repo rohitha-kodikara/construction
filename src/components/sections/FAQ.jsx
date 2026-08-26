@@ -20,10 +20,10 @@ const FAQ = () => {
           light
         />
         
-        <div className="max-w-3xl mx-auto">
+        <div className="max-w-3xl mx-auto noise-bg bg-ink-950/60 backdrop-blur-sm rounded-xl p-6 border border-white/10">
           <Accordion type="single" collapsible className="w-full">
             {faqItems.map((item, idx) => (
-              <AccordionItem key={idx} value={`item-${idx}`} className="border-white/10 mb-4">
+              <AccordionItem key={idx} value={`item-${idx}`} className="border-b border-white/10 mb-4 last:mb-0 last:border-b-0">
                 <AccordionTrigger className="text-left text-lg font-semibold hover:no-underline text-white">
                   {item.question}
                 </AccordionTrigger>

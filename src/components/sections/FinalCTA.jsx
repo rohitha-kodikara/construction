@@ -28,10 +28,10 @@ const FinalCTA = () => {
               Professional construction cleaning designed to leave your completed project clean, polished and ready for what's next.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <CTAButton href="#quote" size="lg" className="min-w-[200px]">
+              <CTAButton href="#quote" size="lg" className="min-w-[140px] sm:min-w-[180px] py-2 sm:py-2.5 text-sm sm:text-base">
                 Request a Quote
               </CTAButton>
-              <CTAButton variant="outline" size="lg" className="min-w-[200px] text-white border-white hover:bg-white/10">
+              <CTAButton variant="outline" size="lg" className="min-w-[140px] sm:min-w-[180px] py-2 sm:py-2.5 text-sm sm:text-base text-white border-white hover:bg-white/10">
                 Contact Us
               </CTAButton>
             </div >

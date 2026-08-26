@@ -21,7 +21,7 @@ const About = () => {
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="relative h-full"
+            className="relative h-full animate-float"
           >
             <div className="relative z-10 rounded-3xl overflow-hidden shadow-2xl w-full h-full max-h-[300px] md:max-h-none">
               <ImageHover>
@@ -52,7 +52,7 @@ const About = () => {
               <p className="text-ink-200 text-lg leading-relaxed mb-8">
                 Serving contractors, developers, and property managers, our team brings specialized knowledge and professional equipment to handle the unique challenges of post-construction environments.
               </p>
-              <button className="text-brand-400 font-bold flex items-center gap-2 group">
+              <button className="text-brand-400 font-bold flex items-center gap-2 group cursor-pointer">
                 Learn More About Us 
                 <span className="group-hover:translate-x-1 transition-transform">→</span>
               </button>

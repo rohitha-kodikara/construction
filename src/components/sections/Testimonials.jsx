@@ -58,13 +58,13 @@ const Testimonials = () => {
           </div>
           <button
             onClick={handlePrev}
-            className="absolute left-0 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-ink-950/60 border border-white/20 flex items-center justify-center text-white hover:bg-ink-950/80 transition-colors"
+            className="absolute left-0 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-ink-950/60 border border-white/20 flex items-center justify-center text-white hover:bg-ink-950/80 transition-colors cursor-pointer"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
           <button
             onClick={handleNext}
-            className="absolute right-0 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-ink-950/60 border border-white/20 flex items-center justify-center text-white hover:bg-ink-950/80 transition-colors"
+            className="absolute right-0 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-ink-950/60 border border-white/20 flex items-center justify-center text-white hover:bg-ink-950/80 transition-colors cursor-pointer"
           >
             <ChevronRight className="w-6 h-6" />
           </button>
@@ -74,7 +74,7 @@ const Testimonials = () => {
             <button
               key={index}
               onClick={() => setCurrentIndex(index)}
-              className={`w-2.5 h-2.5 rounded-full transition-colors ${
+              className={`w-2.5 h-2.5 rounded-full transition-colors cursor-pointer ${
                 index === currentIndex ? 'bg-brand-400' : 'bg-white/30'
               }`}
             />
