@@ -15,7 +15,6 @@ const Hero = () => {
           loop
           playsInline
           className="absolute inset-0 w-full h-full object-cover"
-          poster="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&q=80&w=2000"
         >
           <source src="/videos/hero-bg.mp4" type="video/mp4" />
         </video>

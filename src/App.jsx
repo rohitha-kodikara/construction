@@ -1,8 +1,9 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import Lenis from 'lenis';
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
 import Hero from './components/sections/Hero';
+import Loading from './components/ui/Loading';
 import TrustBar from './components/sections/TrustBar';
 import Services from './components/sections/Services';
 import Process from './components/sections/Process';
@@ -21,6 +22,8 @@ import Contact from './components/sections/Contact';
 import ScrollButtons from './components/ui/ScrollButtons';
 
 function App() {
+  const [isLoading, setIsLoading] = useState(true);
+
   useEffect(() => {
     const lenis = new Lenis();
 
@@ -38,6 +41,7 @@ function App() {
 
   return (
     <div className="relative w-full min-h-screen overflow-x-hidden bg-ink-50">
+      {isLoading && <Loading onComplete={() => setIsLoading(false)} />}
       <Navbar />
       <Hero />
       <main className="relative z-10">
