@@ -109,13 +109,13 @@ const Navbar = () => {
             </button>
           </div>
 
-          <div className="flex flex-col px-6 gap-1 flex-1">
+          <div className="flex flex-col px-6 gap-0.5 flex-1">
             {navigation.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
                 onClick={handleNavClick}
-                className="text-lg font-medium text-white/80 hover:text-white py-3 transition-colors"
+                className="text-lg font-medium text-white/80 hover:text-white py-2 transition-colors"
               >
                 {item.name}
               </a>
