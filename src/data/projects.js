@@ -5,7 +5,7 @@ export const projects = [
     type: 'Commercial',
     service: 'Final Construction Cleaning',
     description: 'Complete post-construction cleaning for a 10,000 sq ft office space.',
-    image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800',
+    image: '/images/project-office.svg',
   },
   {
     id: 'p2',
@@ -13,7 +13,7 @@ export const projects = [
     type: 'Residential',
     service: 'Final Touch Cleaning',
     description: 'Detailed finishing for a newly built luxury home.',
-    image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=800',
+    image: '/images/project-residential.svg',
   },
   {
     id: 'p3',
@@ -21,7 +21,7 @@ export const projects = [
     type: 'Renovation',
     service: 'Post-Renovation Cleaning',
     description: 'Cleaning and polishing after a complete retail space overhaul.',
-    image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=800',
+    image: '/images/project-renovation.svg',
   },
   {
     id: 'p4',
@@ -29,6 +29,6 @@ export const projects = [
     type: 'Commercial',
     service: 'Rough Cleaning',
     description: 'Initial debris removal and site prep for a multi-unit residential project.',
-    image: 'https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&q=80&w=800',
+    image: '/images/project-handover.svg',
   },
 ];

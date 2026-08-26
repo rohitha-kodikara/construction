@@ -41,6 +41,7 @@ const WhyChooseUs = () => {
           subtitle="Why Us"
           title="Why Choose Our Construction Cleaning Team?"
           align="center"
+          light
         />
         
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
@@ -57,7 +58,7 @@ const WhyChooseUs = () => {
                 <CheckCircle2 className="w-6 h-6 text-brand-500" />
               </div>
               <div>
-                <h3 className="text-lg font-bold mb-2">{benefit.title}</h3>
+                <h3 className="text-lg font-bold mb-2 text-ink-100">{benefit.title}</h3>
                 <p className="text-ink-400 text-sm leading-relaxed">{benefit.desc}</p>
               </div>
             </motion.div>

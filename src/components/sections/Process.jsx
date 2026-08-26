@@ -35,9 +35,9 @@ const Process = () => {
 
         <div className="relative">
           {/* Vertical Line for Desktop */}
-          <div className="hidden lg:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-white/20 -translate-x-1/2" />
+          <div className="hidden sm:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-white/20 -translate-x-1/2" />
 
-          <div className="space-y-12 lg:space-y-0">
+          <div className="space-y-12 sm:space-y-0 px-4 sm:px-6">
             {steps.map((step, idx) => {
               const isEven = idx % 2 === 0;
               return (
@@ -47,17 +47,17 @@ const Process = () => {
                   whileInView={{ opacity: 1, x: 0 }}
                   viewport={{ once: true, margin: '-100px' }}
                   transition={{ duration: 0.6, delay: idx * 0.1 }}
-                  className={`relative flex flex-col lg:flex-row items-center ${
-                    isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'
+                  className={`relative flex flex-col sm:flex-row items-center ${
+                    isEven ? 'sm:flex-row' : 'sm:flex-row-reverse'
                   }`}
                 >
                   {/* Left side: text box + line (for even steps) */}
                   {isEven && (
-                    <div className="hidden lg:flex w-1/2 items-center justify-end pr-0">
-                      <div className="text-right max-w-md bg-black/70 rounded-xl p-6 shrink-0">
-                        <span className="text-brand-400 font-bold text-xl mb-2 block">{step.id}</span>
-                        <h3 className="text-2xl font-bold text-white mb-3">{step.title}</h3>
-                        <p className="text-ink-300 leading-relaxed">{step.desc}</p>
+                    <div className="hidden sm:flex w-1/2 items-center justify-end pr-6">
+                      <div className="text-right sm:w-4/5 md:max-w-sm bg-black/70 rounded-xl p-4 md:p-5 shrink-0">
+                        <span className="text-brand-400 font-bold text-lg md:text-xl mb-2 block">{step.id}</span>
+                        <h3 className="text-xl md:text-2xl font-bold text-white mb-2 md:mb-3">{step.title}</h3>
+                        <p className="text-sm md:text-base text-ink-300 leading-relaxed">{step.desc}</p>
                       </div>
                       <div className="h-0.5 bg-white/20 flex-1" />
                     </div>
@@ -65,32 +65,32 @@ const Process = () => {
 
                   {/* Right side: line + text box (for odd steps) */}
                   {!isEven && (
-                    <div className="hidden lg:flex w-1/2 items-center justify-start pl-0">
+                    <div className="hidden sm:flex w-1/2 items-center justify-start pl-6">
                       <div className="h-0.5 bg-white/20 flex-1" />
-                      <div className="text-left max-w-md bg-black/70 rounded-xl p-6 shrink-0">
-                        <span className="text-brand-400 font-bold text-xl mb-2 block">{step.id}</span>
-                        <h3 className="text-2xl font-bold text-white mb-3">{step.title}</h3>
-                        <p className="text-ink-300 leading-relaxed">{step.desc}</p>
+                      <div className="text-left sm:w-4/5 md:max-w-sm bg-black/70 rounded-xl p-4 md:p-5 shrink-0">
+                        <span className="text-brand-400 font-bold text-lg md:text-xl mb-2 block">{step.id}</span>
+                        <h3 className="text-xl md:text-2xl font-bold text-white mb-2 md:mb-3">{step.title}</h3>
+                        <p className="text-sm md:text-base text-ink-300 leading-relaxed">{step.desc}</p>
                       </div>
                     </div>
                   )}
 
                   {/* Mobile content */}
-                  <div className="lg:hidden w-full flex justify-center px-4">
-                    <div className="text-center max-w-md bg-black/90 rounded-xl p-6">
-                      <span className="text-brand-400 font-bold text-xl mb-2 block">{step.id}</span>
-                      <h3 className="text-2xl font-bold text-white mb-3">{step.title}</h3>
-                      <p className="text-ink-300 leading-relaxed">{step.desc}</p>
+                  <div className="sm:hidden w-full flex justify-center px-4">
+                    <div className="text-center max-w-sm bg-black/90 rounded-xl p-4">
+                      <span className="text-brand-400 font-bold text-lg mb-2 block">{step.id}</span>
+                      <h3 className="text-xl font-bold text-white mb-2">{step.title}</h3>
+                      <p className="text-sm text-ink-300 leading-relaxed">{step.desc}</p>
                     </div>
                   </div>
 
                   {/* Step Node */}
-                  <div className="absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-600 border-4 border-ink-900 shadow-lg z-10 flex items-center justify-center hidden lg:flex">
+                  <div className="absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-600 border-4 border-ink-900 shadow-lg z-10 flex items-center justify-center hidden sm:flex">
                      <div className="w-2 h-2 bg-white rounded-full" />
                   </div>
 
                   {/* Spacer for desktop */}
-                  <div className="hidden lg:block lg:w-1/2" />
+                  <div className="hidden sm:block sm:w-1/2" />
                 </motion.div>
               );
             })}

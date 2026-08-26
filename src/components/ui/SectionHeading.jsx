@@ -23,7 +23,7 @@ const SectionHeading = ({ title, subtitle, align = 'left', light = false, classN
       )}
       <h2 className={cn(
         "text-3xl md:text-4xl font-bold leading-tight",
-        light ? 'text-white' : 'text-ink-900'
+        light ? 'text-ink-300' : 'text-ink-900'
       )}>
         {title}
       </h2>

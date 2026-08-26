@@ -21,7 +21,7 @@ const ProjectCard = ({ title, type, service, description, image, className = "" 
       <img 
         src={image} 
         alt={title} 
-        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" 
+        className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
       />
       
       <div className="absolute inset-0 bg-gradient-to-t from-ink-950 via-ink-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300" />
