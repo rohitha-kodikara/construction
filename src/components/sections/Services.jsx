@@ -14,7 +14,7 @@ const Services = () => {
           alt=""
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-ink-950/65" />
+        <div className="absolute inset-0 bg-black/70" />
       </div>
 
       <Container className="relative z-10">

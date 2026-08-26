@@ -15,15 +15,16 @@ const SectionHeading = ({ title, subtitle, align = 'left', light = false, classN
     )}>
       {subtitle && (
         <span className={cn(
-          "font-semibold tracking-wider uppercase text-sm mb-3",
-          light ? 'text-brand-400' : 'text-brand-600'
+          "font-semibold tracking-wider uppercase text-sm mb-3 px-4 py-1.5 bg-black/70 border border-yellow-400 rounded-xl inline-block w-fit",
+          light ? 'text-brand-400' : 'text-brand-600',
+          align === 'center' && 'mx-auto'
         )}>
           {subtitle}
         </span>
       )}
       <h2 className={cn(
         "text-3xl md:text-4xl font-bold leading-tight",
-        light ? 'text-ink-300' : 'text-ink-900'
+        light ? 'text-white' : 'text-ink-900'
       )}>
         {title}
       </h2>

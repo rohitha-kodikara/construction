@@ -9,8 +9,8 @@ import React from 'react';
 
 const ImageHover = ({ children, className = "" }) => {
   return (
-    <div className={`relative overflow-hidden group ${className}`}>
-      <div className="transition-transform duration-500 ease-out group-hover:scale-105">
+    <div className={`relative overflow-hidden group h-full ${className}`}>
+      <div className="transition-transform duration-500 ease-out group-hover:scale-105 h-full">
         {children}
       </div>
       <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">

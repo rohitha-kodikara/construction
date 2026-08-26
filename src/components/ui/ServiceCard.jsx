@@ -14,7 +14,7 @@ import { cn } from '@/lib/utils';
 const ServiceCard = ({ title, description, icon: Icon, image, className = "" }) => {
   return (
     <div className={cn(
-      "group flex flex-col h-full bg-white/80 rounded-2xl border border-brand-500 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300",
+      "group flex flex-col h-full noise-bg bg-ink-950/60 backdrop-blur-sm rounded-xl border border-orange-400 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 animate-shake",
       className
     )}>
       {image && (
@@ -25,15 +25,15 @@ const ServiceCard = ({ title, description, icon: Icon, image, className = "" }) 
       
       <div className="p-6 flex flex-col flex-grow">
         <div className="mb-4">
-          <Icon className="w-6 h-6 text-brand-600" />
+          <Icon className="w-6 h-6 text-brand-400" />
         </div>
         
-        <h3 className="text-xl font-bold text-ink-900 mb-2">{title}</h3>
-        <p className="text-ink-600 text-sm leading-relaxed mb-6 flex-grow">
+        <h3 className="text-xl font-bold text-white mb-2">{title}</h3>
+        <p className="text-ink-200 text-sm leading-relaxed mb-6 flex-grow">
           {description}
         </p>
         
-        <button className="text-brand-600 font-semibold text-sm text-left hover:underline">
+        <button className="text-brand-400 font-semibold text-sm text-left hover:underline">
           Learn More →
         </button>
       </div>

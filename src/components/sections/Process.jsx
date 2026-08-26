@@ -22,7 +22,7 @@ const Process = () => {
           alt=""
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-ink-950/65" />
+        <div className="absolute inset-0 bg-black/70" />
       </div>
 
       <Container className="relative z-10">
@@ -35,7 +35,7 @@ const Process = () => {
 
         <div className="relative">
           {/* Vertical Line for Desktop */}
-          <div className="hidden sm:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-white/20 -translate-x-1/2" />
+          <div className="hidden sm:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-white/50 -translate-x-1/2" />
 
           <div className="space-y-12 sm:space-y-0 px-4 sm:px-6">
             {steps.map((step, idx) => {
@@ -54,20 +54,20 @@ const Process = () => {
                   {/* Left side: text box + line (for even steps) */}
                   {isEven && (
                     <div className="hidden sm:flex w-1/2 items-center justify-end pr-6">
-                      <div className="text-right sm:w-4/5 md:max-w-sm bg-black/70 rounded-xl p-4 md:p-5 shrink-0">
+                      <div className={`text-right sm:w-4/5 md:max-w-sm bg-black/70 border border-orange-400 rounded-xl p-4 md:p-5 shrink-0 ${idx === 0 ? 'animate-float' : `animate-float-delay-${idx}`}`}>
                         <span className="text-brand-400 font-bold text-lg md:text-xl mb-2 block">{step.id}</span>
                         <h3 className="text-xl md:text-2xl font-bold text-white mb-2 md:mb-3">{step.title}</h3>
                         <p className="text-sm md:text-base text-ink-300 leading-relaxed">{step.desc}</p>
                       </div>
-                      <div className="h-0.5 bg-white/20 flex-1" />
+                      <div className="h-0.5 bg-white/50 flex-1" />
                     </div>
                   )}
 
                   {/* Right side: line + text box (for odd steps) */}
                   {!isEven && (
                     <div className="hidden sm:flex w-1/2 items-center justify-start pl-6">
-                      <div className="h-0.5 bg-white/20 flex-1" />
-                      <div className="text-left sm:w-4/5 md:max-w-sm bg-black/70 rounded-xl p-4 md:p-5 shrink-0">
+                      <div className="h-0.5 bg-white/50 flex-1" />
+                      <div className={`text-left sm:w-4/5 md:max-w-sm bg-black/70 border border-orange-400 rounded-xl p-4 md:p-5 shrink-0 ${idx === 0 ? 'animate-float' : `animate-float-delay-${idx}`}`}>
                         <span className="text-brand-400 font-bold text-lg md:text-xl mb-2 block">{step.id}</span>
                         <h3 className="text-xl md:text-2xl font-bold text-white mb-2 md:mb-3">{step.title}</h3>
                         <p className="text-sm md:text-base text-ink-300 leading-relaxed">{step.desc}</p>
@@ -77,7 +77,7 @@ const Process = () => {
 
                   {/* Mobile content */}
                   <div className="sm:hidden w-full flex justify-center px-4">
-                    <div className="text-center max-w-sm bg-black/90 rounded-xl p-4">
+                    <div className={`text-center max-w-sm bg-black/90 border border-orange-400 rounded-xl p-4 ${idx === 0 ? 'animate-float' : `animate-float-delay-${idx}`}`}>
                       <span className="text-brand-400 font-bold text-lg mb-2 block">{step.id}</span>
                       <h3 className="text-xl font-bold text-white mb-2">{step.title}</h3>
                       <p className="text-sm text-ink-300 leading-relaxed">{step.desc}</p>

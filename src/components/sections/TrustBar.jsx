@@ -14,12 +14,14 @@ const TrustBar = () => {
   ];
 
   return (
-    <div className="relative bg-ink-900 py-8 border-b border-ink-800 overflow-hidden">
-      {/* Dark gradients */}
-      <div className="absolute top-0 left-0 w-96 h-96 bg-brand-500/10 rounded-full blur-[120px] -ml-48 -mt-48 pointer-events-none" />
-      <div className="absolute bottom-0 right-0 w-96 h-96 bg-brand-600/10 rounded-full blur-[120px] -mr-48 -mb-48 pointer-events-none" />
+    <div className="relative py-8 border-b border-white/10 overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/images/track.jpg')" }}
+      />
+      <div className="absolute inset-0 bg-black/70" />
 
-      <Container>
+      <Container className="relative z-10">
         <div className="relative flex flex-wrap justify-center lg:justify-between items-center gap-y-4 gap-x-8 transition-all duration-500">
           {items.map((item, idx) => (
             <motion.div

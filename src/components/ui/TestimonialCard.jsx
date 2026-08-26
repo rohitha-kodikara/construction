@@ -12,12 +12,12 @@ import React from 'react';
 
 const TestimonialCard = ({ name, role, content, rating, className = "" }) => {
   return (
-    <div className={`p-8 bg-white rounded-3xl border border-ink-100 shadow-sm ${className}`}>
+    <div className={`noise-bg bg-ink-950/60 backdrop-blur-sm rounded-xl border border-orange-400 p-8 ${className}`}>
       <div className="flex gap-1 mb-4">
         {[...Array(5)].map((_, i) => (
           <svg
             key={i}
-            className={`w-5 h-5 ${i < rating ? "text-brand-500" : "text-ink-200"}`}
+            className={`w-5 h-5 ${i < rating ? "text-brand-400" : "text-ink-500"}`}
             fill="currentColor"
             viewBox="0 0 20 20"
           >
@@ -25,12 +25,12 @@ const TestimonialCard = ({ name, role, content, rating, className = "" }) => {
           </svg>
         ))}
       </div>
-      <p className="text-ink-800 text-lg italic mb-8 leading-relaxed">
+      <p className="text-ink-200 text-lg italic mb-8 leading-relaxed">
         "{content}"
       </p>
       <div>
-        <h4 className="font-bold text-ink-900">{name}</h4>
-        <p className="text-ink-500 text-sm">{role}</p>
+        <h4 className="font-bold text-white">{name}</h4>
+        <p className="text-ink-400 text-sm">{role}</p>
       </div >
     </div>
   );

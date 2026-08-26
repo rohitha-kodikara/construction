@@ -33,8 +33,12 @@ const features = [
 
 const WhyChooseUs = () => {
   return (
-    <section id="why-us" className="py-24 md:py-32 bg-ink-950 text-white relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none blueprint-grid" />
+    <section id="why-us" className="relative py-24 md:py-32 overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/images/track.jpg')" }}
+      />
+      <div className="absolute inset-0 bg-black/70" />
       
       <Container className="relative z-10">
         <SectionHeading
@@ -52,14 +56,14 @@ const WhyChooseUs = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className="flex gap-4"
+              className={`noise-bg bg-ink-950/60 backdrop-blur-sm rounded-xl border border-orange-400 p-6 flex gap-4 ${idx === 0 ? 'animate-float' : `animate-float-delay-${idx}`}`}
             >
               <div className="shrink-0">
-                <CheckCircle2 className="w-6 h-6 text-brand-500" />
+                <CheckCircle2 className="w-6 h-6 text-brand-400" />
               </div>
               <div>
-                <h3 className="text-lg font-bold mb-2 text-ink-100">{benefit.title}</h3>
-                <p className="text-ink-400 text-sm leading-relaxed">{benefit.desc}</p>
+                <h3 className="text-lg font-bold mb-2 text-white">{benefit.title}</h3>
+                <p className="text-ink-300 text-sm leading-relaxed">{benefit.desc}</p>
               </div>
             </motion.div>
           ))}

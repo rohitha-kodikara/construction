@@ -19,8 +19,13 @@ const BeforeAfter = ({ className = "" }) => {
   };
 
   return (
-    <section className="py-24 md:py-32 bg-ink-950">
-      <Container>
+    <section className="relative py-24 md:py-32 bg-ink-950">
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: "url('/images/track.jpg')" }}
+        />
+        <div className="absolute inset-0 bg-black/70" />
+      <Container className="relative z-10">
         <SectionHeading
           subtitle="Transformation"
           title="See the Difference We Make"

@@ -6,11 +6,14 @@ import { motion } from 'framer-motion';
 
 const FinalCTA = () => {
   return (
-    <section className="py-24 md:py-32 bg-white overflow-hidden">
-      <Container>
-        <div className="relative bg-ink-900 rounded-[3rem] p-8 md:p-20 overflow-hidden text-center">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-brand-500/20 rounded-full blur-[120px] -mr-48 -mt-48" />
-          <div className="absolute bottom-0 left-0 w-96 h-96 bg-brand-600/10 rounded-full blur-[120px] -ml-48 -mb-48" />
+    <section className="relative py-24 md:py-32 overflow-hidden">
+      <div 
+        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url('/images/track.jpg')" }}
+      />
+      <div className="absolute inset-0 bg-black/70" />
+      <Container className="relative z-10">
+        <div className="relative noise-bg bg-ink-950/60 backdrop-blur-sm rounded-3xl p-8 md:p-20 overflow-hidden text-center border border-white/10">
 
           <motion.div
             initial={{ opacity: 0, y: 20 }}
